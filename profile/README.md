@@ -1,4 +1,10 @@
-<a href="https://www.openboa.ai/"><img src="./assets/openboa-city.svg" width="100%" alt="OpenBoa. A bookshelf becomes a bridge into a city built by agents."></a>
+<a href="https://www.openboa.ai/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/openboa-city.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/openboa-city-dark.gif">
+    <img src="./assets/openboa-city-light.gif" width="100%" alt="OpenBoa. A bookshelf becomes a bridge into a city built by agents.">
+  </picture>
+</a>
 
 ### How big is a team of one?
 
